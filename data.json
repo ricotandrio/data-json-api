@@ -1,0 +1,20 @@
+{
+  "project":[
+    {
+      "key": 1,
+      "title": "Personal Website",
+      "link": "https://github.com/ricotandrio/personal-react",
+      "image": "image1",
+      "desc": "This website was built using React.js, Tailwind CSS, and a bit of vanilla CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below."
+    },
+    {
+      "key": 2,
+      "title": "Data Structure and Algorithm Snippet",
+      "link": "/404",
+      "image": "image2",
+      "desc": "This repository is a comprehensive collection of C/C++ code, mostly in C, and it's focused on data structures and algorithms. It provides meticulously crafted implementations and solutions to enhance understanding and proficiency in this field. Feel free to explore and utilize the code within this repository."
+    }
+  ],
+  "textabout": "Hello! 👋 This text will be updated soon ✌️. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in"
+}
+
