@@ -4,14 +4,14 @@
       "key": 1,
       "title": "This Website",
       "link": "/404",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140491570467049592/isometric-mockups-3.png",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140656927932690525/web1.png",
       "desc": "This website was built using React.js, Tailwind CSS, and a bit of vanilla CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below."
     },
     {
       "key": 2,
       "title": "Data Structure and Algorithm Snippet",
       "link": "/404",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140491570467049592/isometric-mockups-3.png",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140656927932690525/web1.png",
       "desc": "This repository is a comprehensive collection of C/C++ code, mostly in C, and it's focused on data structures and algorithms. It provides meticulously crafted implementations and solutions to enhance understanding and proficiency in this field. Feel free to explore and utilize the code within this repository."
     }
   ],
