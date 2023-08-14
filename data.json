@@ -4,14 +4,14 @@
       "key": 1,
       "title": "This Website",
       "link": "/404",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1139813184602128384/porto.jpg",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140491570467049592/isometric-mockups-3.png",
       "desc": "This website was built using React.js, Tailwind CSS, and a bit of vanilla CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below."
     },
     {
       "key": 2,
       "title": "Data Structure and Algorithm Snippet",
       "link": "/404",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1139813184602128384/porto.jpg",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140491570467049592/isometric-mockups-3.png",
       "desc": "This repository is a comprehensive collection of C/C++ code, mostly in C, and it's focused on data structures and algorithms. It provides meticulously crafted implementations and solutions to enhance understanding and proficiency in this field. Feel free to explore and utilize the code within this repository."
     }
   ],
@@ -20,5 +20,67 @@
   "linkedin": "https://id.linkedin.com/",
   "hackerrank": "https://www.hackerrank.com/",
   "mailto": "#",
-  "resume": ""
+  "resume": "",
+  "tech": [
+    {
+      "key": 1,
+      "name": "c",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg",
+      "document": "https://www.cprogramming.com/"
+    },
+    {
+      "key": 2,
+      "name": "python",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+      "document": "https://www.python.org"
+    },
+    {
+      "key": 3,
+      "name": "html5",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg",
+      "document": "https://www.w3.org/html/"
+    },
+    {
+      "key": 4,
+      "name": "css3",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg",
+      "document": "https://www.w3schools.com/css/"
+    },
+    {
+      "key": 5,
+      "name": "javascript",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "document": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    {
+      "key": 6,
+      "name": "react",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg",
+      "document": "https://reactjs.org/"
+    },
+    {
+      "key": 7,
+      "name": "nodejs",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg",
+      "document": "https://nodejs.org"
+    },
+    {
+      "key": 8,
+      "name": "tailwindcss",
+      "image": "https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg",
+      "document": "https://tailwindcss.com/"
+    },
+    {
+      "key": 9,
+      "name": "git",
+      "image": "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg",
+      "document": "https://git-scm.com/"
+    },
+    {
+      "key": 10,
+      "name": "figma",
+      "image": "https://www.vectorlogo.zone/logos/figma/figma-icon.svg",
+      "document": "https://www.figma.com/"
+    }
+  ]
 }
