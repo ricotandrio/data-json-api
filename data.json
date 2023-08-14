@@ -3,7 +3,7 @@
     {
       "key": 1,
       "title": "This Website",
-      "link": "/404",
+      "link": "https://github.com/ricotandrio/personal-react",
       "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140656927932690525/web1.png",
       "desc": "This website was built using React.js, Tailwind CSS, and a bit of vanilla CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below."
     },
