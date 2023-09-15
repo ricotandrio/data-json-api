@@ -15,7 +15,7 @@
       "desc": "This repository is a comprehensive collection of C/C++ code, mostly in C, and it's focused on data structures and algorithms. It provides meticulously crafted implementations and solutions to enhance understanding and proficiency in this field. Feel free to explore and utilize the code within this repository."
     }
   ],
-  "textabout": "Hello! 👋 This text will be updated soon ✌️. Lorem ipsum dolor sit, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in",
+  "textabout": "Hello! 👋 This text will be updated soon ✌️. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in",
   "texthome": "Hello! 👋 I/'m <<name>> Lorem ipsum dolor sit amet, consectetur ",
   "github": "https://github.com/ricotandrio",
   "linkedin": "https://id.linkedin.com/",
@@ -60,12 +60,6 @@
       "document": "https://reactjs.org/"
     },
     {
-      "ID": 7,
-      "name": "nodejs",
-      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg",
-      "document": "https://nodejs.org"
-    },
-    {
       "ID": 8,
       "name": "tailwindcss",
       "image": "https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg",
@@ -82,6 +76,18 @@
       "name": "figma",
       "image": "https://www.vectorlogo.zone/logos/figma/figma-icon.svg",
       "document": "https://www.figma.com/"
+    },
+    {
+      "ID": 11,
+      "name": "MySql",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg",
+      "document": "https://www.mysql.com/"
+    },
+    {
+      "ID": 12,
+      "name": "Java",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+      "document": "https://www.java.com"
     }
   ]
 }
