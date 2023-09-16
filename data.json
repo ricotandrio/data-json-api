@@ -13,7 +13,7 @@
       "ID": 2,
       "title": "Data Structure and Algorithm Snippet",
       "link": "https://github.com/ricotandrio/data-structure-and-algorithm",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152247128551333969/dsa.png",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152425224848027688/dsa.png",
       "desc": "This repository is a comprehensive collection of C/C++ code, mostly in C, and it's focused on data structures and algorithms. It provides meticulously crafted implementations and solutions to enhance understanding and proficiency in this field. Feel free to explore and utilize the code within this repository.",
       "type": "Personal Project",
       "tech": ["C", "C++"]
@@ -22,7 +22,7 @@
       "ID": 3,
       "title": "Spotify Clone",
       "link": "https://github.com/ricotandrio/clone-spotify",
-      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152236685602607245/clone-spotify.png",
+      "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152425248487112755/spotify.png",
       "desc": "My personal project, the Spotify clone, was constructed using React.js and Tailwind CSS. It leverages the Spotify API to fetch and display specific data. This clone serves as a creative endeavor where I've replicated some of Spotify's functionalities for learning and practice. Through React.js and Tailwind CSS, I've created a user interface resembling Spotify's design while utilizing the Spotify API to obtain relevant information.",
       "type": "Personal Project",
       "tech": ["React.js", "TailWind CSS", "Spotify API"]
