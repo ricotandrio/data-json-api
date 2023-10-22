@@ -33,7 +33,7 @@
       "desc": "My personal project with CRUD Operations, the Spotify clone, was constructed using React.js and Tailwind CSS. It leverages the Spotify API to fetch and display specific data. This clone serves as a creative endeavor where I've replicated some of Spotify's functionalities for learning and practice. Through React.js and Tailwind CSS, I've created a user interface resembling Spotify's design while utilizing the Spotify API to obtain relevant information.",
       "type": "Personal Project",
       "year": "2023",
-      "tech": ["React.js", "TailWind CSS", "Spotify API"],
+      "tech": ["React.js", "TailWind CSS", "Spotify API", "Firebase"],
       "contributors": ["/"]
     }
   ],
