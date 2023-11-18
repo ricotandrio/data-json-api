@@ -6,10 +6,10 @@
       "link": "https://github.com/ricotandrio/personal-react",
       "live": "https://ricotandrio.netlify.app",
       "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1140656927932690525/web1.png",
-      "desc": "Static Website. This website was built using React.js, Tailwind CSS, and a bit of vanilla CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below.",
+      "desc": "Static Website. This website was built using React.js and Tailwind CSS. Additionally, I utilized framer-motion for some animations on this site. You can visit and explore the source by clicking the button below.",
       "type": "Personal Project",
       "year": "2023",
-      "tech": ["React.js", "TailWind CSS", "Framer-Motion"],
+      "tech": ["React.js", "TailWind CSS"],
       "contributors": ["/"]
     },
     {
@@ -30,10 +30,10 @@
       "link": "https://github.com/ricotandrio/clone-spotify",
       "live": "https://clone-spotify-deployment.netlify.app",
       "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152425248487112755/spotify.png",
-      "desc": "My personal project with CRUD Operations, the Spotify clone, was constructed using React.js and Tailwind CSS. It leverages the Spotify API to fetch and display specific data. This clone serves as a creative endeavor where I've replicated some of Spotify's functionalities for learning and practice. Through React.js and Tailwind CSS, I've created a user interface resembling Spotify's design while utilizing the Spotify API to obtain relevant information.",
+      "desc": "My fun project, a Spotify clone featuring CRUD operations, was created using React.js and Tailwind CSS. This project utilizes the Spotify API to retrieve and display specific data, while also use Firebase to store account progress. It represents a creative endeavor that allowed me to replicate some of Spotify's functionalities for learning and practice. By leveraging React.js and Tailwind CSS, I've developed a user interface that closely resembles Spotify's design, while utilizing the Spotify API to access relevant information.",
       "type": "Personal Project",
       "year": "2023",
-      "tech": ["React.js", "TailWind CSS", "Spotify API"],
+      "tech": ["React.js", "TailWind CSS", "Firebase"],
       "contributors": ["/"]
     }
   ],
