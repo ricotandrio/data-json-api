@@ -30,10 +30,10 @@
       "link": "https://github.com/ricotandrio/clone-spotify",
       "live": "https://clone-spotify-deployment.netlify.app",
       "image": "https://cdn.discordapp.com/attachments/1139813178818166846/1152425248487112755/spotify.png",
-      "desc": "My fun project, a Spotify clone featuring CRUD operations, was created using React.js and Tailwind CSS. This project utilizes the Spotify API to retrieve and display specific data, while also use Firebase to store account progress. It represents a creative endeavor that allowed me to replicate some of Spotify's functionalities for learning and practice. By leveraging React.js and Tailwind CSS, I've developed a user interface that closely resembles Spotify's design, while utilizing the Spotify API to access relevant information.",
+      "desc": "My personal project with CRUD Operations, the Spotify clone, was constructed using React.js and Tailwind CSS. It leverages the Spotify API to fetch and display specific data. This clone serves as a creative endeavor where I've replicated some of Spotify's functionalities for learning and practice. Through React.js and Tailwind CSS, I've created a user interface resembling Spotify's design while utilizing the Spotify API to obtain relevant information.",
       "type": "Personal Project",
       "year": "2023",
-      "tech": ["React.js", "TailWind CSS", "Spotify API", "Firebase"],
+      "tech": ["React.js", "TailWind CSS", "Spotify API"],
       "contributors": ["/"]
     }
   ],
@@ -44,7 +44,7 @@
   "hackerrank": "https://www.hackerrank.com/",
   "mailto": "#",
   "resume": "",
-  "marquee": "Hello World Hello World Hello Wor",
+  "marquee": "Hello World Hello World Hello World",
   "tech": [
     {
       "ID": 1,
@@ -54,27 +54,27 @@
     },
     {
       "ID": 2,
-      "name": "python",
-      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
-      "document": "https://www.python.org"
+      "name": "java",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+      "document": "https://www.java.com"
     },
     {
       "ID": 3,
+      "name": "javascript",
+      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+      "document": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    {
+      "ID": 4,
       "name": "html5",
       "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg",
       "document": "https://www.w3.org/html/"
     },
     {
-      "ID": 4,
+      "ID": 5,
       "name": "css3",
       "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg",
       "document": "https://www.w3schools.com/css/"
-    },
-    {
-      "ID": 5,
-      "name": "javascript",
-      "image": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
-      "document": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
     },
     {
       "ID": 6,
