@@ -63,10 +63,29 @@
   ],
   "textabout": "A dedicated and curious student currently pursuing a bachelor's degree in Computer Science with a specialization in database technology, I enjoy exploring and embracing challenges. Actively seeking out opportunities to improve my knowledge and skills, I am also involved in mentoring program as a mentor. My ultimate goal is to make meaningful contributions to every aspect of my academic and professional journey.",
   "texthome": "Hello! 👋 I'm currently a second-year student majoring in Computer Science at Bina Nusantara University.",
-  "github": "https://github.com/ricotandrio",
-  "linkedin": "/404",
-  "hackerrank": "https://www.hackerrank.com/profile/ricotan",
-  "dribbble": "https://dribbble.com/ricotandrio",
+  "social": [
+    {
+      "name": "Linkedin",
+      "img": "https://firebasestorage.googleapis.com/v0/b/firestore-file-deployment.appspot.com/o/bi_linkedin.png?alt=media&token=9e2130fb-b264-4b38-a054-862e250061ce",
+      "link": "/404"
+    },
+    {
+      "name": "Github",
+      "img": "https://firebasestorage.googleapis.com/v0/b/firestore-file-deployment.appspot.com/o/bi_github.png?alt=media&token=1eb857f2-dcb9-4e66-8641-85b074b2e89c",
+      "link": "https://github.com/ricotandrio"
+    },
+    {
+      "name": "Hackerrank",
+      "img": "https://firebasestorage.googleapis.com/v0/b/firestore-file-deployment.appspot.com/o/hackerrank.png?alt=media&token=3f2b6801-8808-46f8-9a1e-7d4220c39f19",
+      "link": "https://www.hackerrank.com/profile/ricotan"
+    },
+    {
+      "name": "Dribbble",
+      "img": "https://firebasestorage.googleapis.com/v0/b/firestore-file-deployment.appspot.com/o/dribble.svg?alt=media&token=305cdb3e-5490-44af-86fc-ca1e7c2bdb6a",
+      "link": "https://dribbble.com/ricotandrio"
+    }
+  ],
+  "year": "2023",
   "email": "ricotandrio@outlook.com",
   "resume": "",
   "marquee": "Hello World Hello World Hello World",
