@@ -1,0 +1,60 @@
+{
+  "expense": [
+    {
+      "type": "food",
+      "name": "Groceries",
+      "amount": 50.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Weekly grocery shopping",
+      "paid_method": "credit card"
+    },
+    {
+      "type": "entertainment",
+      "name": "Movie Tickets",
+      "amount": 25.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Watching a movie with friends",
+      "paid_method": "debit card"
+    },
+    {
+      "type": "transportation",
+      "name": "Uber Ride",
+      "amount": 15.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Ride to work",
+      "paid_method": "e-wallet"
+    },
+    {
+      "type": "clothing",
+      "name": "T-Shirt",
+      "amount": 20.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "New t-shirt for casual wear",
+      "paid_method": "cash"
+    },
+    {
+      "type": "bills",
+      "name": "Electricity Bill",
+      "amount": 80.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Monthly electricity bill",
+      "paid_method": "credit card"
+    },
+    {
+      "type": "education",
+      "name": "Textbooks",
+      "amount": 100.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Purchase textbooks for new semester",
+      "paid_method": "credit card"
+    },
+    {
+      "type": "other",
+      "name": "Gift",
+      "amount": 30.00,
+      "date": "2024-03-17 12:23:00.000",
+      "description": "Birthday gift for a friend",
+      "paid_method": "cash"
+    }
+  ]
+}
