@@ -84,7 +84,7 @@
       "link": "https://github.com/Meja-Belajar",
       "live": "https://github.com/Meja-Belajar",
       "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fmejabelajar.png?alt=media&token=696b4d4b-acf5-4e4c-b099-3f67a9df1222",
-      "desc": "This project is part of the Software Engineering course. In this project, I work as a Web UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion. Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
+      "desc": "This project is part of the Software Engineering course. In this project, I contributed as a UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion. Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
       "type": "University Project",
       "year": "2024",
       "tech": ["React", "Typescript", "Redux", "TailwindCSS", "NextUI", "Go", "PostgreSQL", "GORM"],
