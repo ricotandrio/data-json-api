@@ -1,0 +1,138 @@
+{
+  "project":[
+    {
+      "ID": 9,
+      "title": "AxForPatty",
+      "link": "https://github.com/ricotandrio/axforpatty",
+      "live": "https://github.com/ricotandrio/axforpatty",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Faxforpatty.png?alt=media&token=f7ece095-82d5-4155-ae85-2a20df17f996",
+      "desc": "This project was completed during my assistant recruitment training. The project describes a scenario where you, a full-time programmer from a small company who also takes on freelance gigs, are approached by a friend wanting to build a restaurant in your hometown. Knowing you're looking for new work, they offer you a lucrative opportunity to create a small simulation restaurant game using multithreading. This game would simulate customer behavior, including their patience levels, to help your friend understand restaurant operations.",
+      "type": "University Project",
+      "year": "2023",
+      "tech": ["Java", "Multithreading"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 4,
+      "title": "Bersihkan",
+      "link": "https://github.com/ricotandrio/bersihkan.app",
+      "live": "https://ricotandrio.github.io/bersihkan.app/",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fbersihkan.jpg?alt=media&token=c661acc9-aa76-4aae-a545-2ea5d795a27e",
+      "desc": "Looking at the waste problem in Indonesia, we want to create a website application that aims to help solve the waste problem by collecting waste, with a priority on household waste. Users can earn points in exchange for collecting trash, which can be used to redeem prizes.",
+      "type": "University Project",
+      "year": "2023",
+      "tech": ["HTML", "CSS", "JS"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 5,
+      "title": "JCC",
+      "link": "https://github.com/ricotandrio/jcc-project",
+      "live": "https://ricotandrio.github.io/jcc-project/",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fjcc.png?alt=media&token=95a4db93-fa73-41a4-9728-0dbf5c4a9c6e",
+      "desc": "JCC is a famous conference center located in Jakarta, Indonesia. JCC is one of the earliest as well as popular convention centers in Jakarta. First opened in 1974, JCC many important national and international conference, exhibition, fair, indoor sports, and musical concerts were held at JCC including 11th Non-Aligned Movement Conference and Asian-African Conference. It is a very venue place throughout the year. JCC is currently planning to create a website for their conference center services. So JCC can reach their goal to become an international level conference center in Indonesia. So, the JCC website need to have simple and elegant design. To achieve that, JCC needs to create a website prototype and company website that represents the JCC image. So, JCC entrusts you as a web designer to design their website prototypes and create a company website.",
+      "type": "University Project",
+      "year": "2023",
+      "tech": ["HTML", "CSS", "JS"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 6,
+      "title": "Calm",
+      "link": "https://www.figma.com/file/0xHDfbNbEdWiqCmgAd6hJo/CALM?type=design&node-id=0%3A1&mode=design&t=Fn1w1Sbs4jzpk6FS-1",
+      "live": "https://www.figma.com/file/0xHDfbNbEdWiqCmgAd6hJo/CALM?type=design&node-id=0%3A1&mode=design&t=Fn1w1Sbs4jzpk6FS-1",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fcalm.png?alt=media&token=140678a7-6012-4121-a79f-86bb1b6b64c7",
+      "desc": "This website design is created for my Human and Computer Interaction course exam. The website aims to provide online counseling sessions with professional psychologists or psychiatrists through 'Calm.' Targeting children, adolescents, and adults, the application seeks to facilitate mental healing and support self-help initiatives. By offering a digital platform for mental health care, 'Calm' endeavors to mitigate the adverse psychological impacts of technology and foster a healthier digital environment for users.",
+      "type": "University Project",
+      "year": "2023",
+      "tech": ["Figma"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 3,
+      "title": "Spotify Clone",
+      "link": "https://github.com/ricotandrio/clone-spotify",
+      "live": "https://clone-spotify-deployment.netlify.app",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fspotify-clone.png?alt=media&token=89ec51f5-93dd-4394-942f-f5f6ebd886dd",
+      "desc": "My fun project, a Spotify clone featuring CRUD operations, was created using React.js and Tailwind CSS. This project utilizes the Spotify API to retrieve and display specific data, while also use Firebase to store account progress. It represents a creative endeavor that allowed me to replicate some of Spotify's functionalities for learning and practice. By leveraging React.js and Tailwind CSS, I've developed a user interface that closely resembles Spotify's design, while utilizing the Spotify API to access relevant information.",
+      "type": "Personal Project",
+      "year": "2024",
+      "tech": ["React.js", "TailWind CSS", "Firebase", "SpotifyAPI"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 7,
+      "title": "Wealth Watcher",
+      "link": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
+      "live": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fwealthwatcher.png?alt=media&token=1518c829-4394-4cb4-a66e-d745f8a34a22",
+      "desc": "This fun project represents my journey of learning Flutter with BLoC as state management. It's a mobile app designed for managing expenses and incomes, built using Flutter. Firebase handles authentication, Firestore serves as the database, and BLoC manages the state.",
+      "type": "Personal Project",
+      "year": "2024",
+      "tech": ["Flutter", "BLoC", "Firebase"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 10,
+      "title": "Meja Belajar",
+      "link": "https://github.com/Meja-Belajar",
+      "live": "https://github.com/Meja-Belajar",
+      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fmejabelajar.png?alt=media&token=696b4d4b-acf5-4e4c-b099-3f67a9df1222",
+      "desc": "This project is part of the Software Engineering course. In this project, I contributed as a UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion. Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
+      "type": "University Project",
+      "year": "2024",
+      "tech": ["React", "Typescript", "Redux", "TailwindCSS", "NextUI", "Go", "PostgreSQL", "GORM"],
+      "contributors": ["/"],
+      "status": "Finished"
+    },
+    {
+      "ID": 8,
+      "title": "Fake Payment API",
+      "link": "https://github.com/ricotandrio/fake-payment-api",
+      "live": "https://documenter.getpostman.com/view/34411247/2sA3JJ82nT",
+      "image": "https://images.unsplash.com/photo-1690585703267-de31ea667ef0?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "desc": "The Fake Payment API offers fake payment information for application prototyping purposes. This API facilitates the generation of QR code payments.",
+      "type": "Personal Project",
+      "year": "2024",
+      "tech": ["Typescript", "Express.js", "Prisma", "Postman"],
+      "contributors": ["/"],
+      "status": "Finished"
+    }
+  ],
+  "textabout": "I am currently pursuing a bachelor's degree in Computer Science, specializing in database technology. I have a strong interest in technology, programming, and web development.",
+  "texthome": "Hello! 👋 I'm currently a second-year student majoring in Computer Science at Bina Nusantara University.",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/ricotandrio/",
+    "github": "https://github.com/ricotandrio",
+    "hackerrank": "https://www.hackerrank.com/ricotandrio",
+    "dribbble": "https://dribbble.com/ricotandrio"
+  },
+  "year": "2024",
+  "email": "ricotandrio@outlook.com",
+  "navigation": [
+    { 
+      "key": 1, 
+      "name": "HOME", 
+      "link": "/" 
+    },
+    {
+      "key": 2,
+      "name": "CONTACT",
+      "link": "mailto:ricotandrio@outlook.com"
+    },
+    {
+      "key": 3,
+      "name": "SOURCE CODE",
+      "link": "/404"
+    }
+  ],
+  "resume": "",
+  "marquee": "Hello World Hello World Hello World",
+  "status": "Second Year Computer Science Student"
+}
