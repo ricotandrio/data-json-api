@@ -18,7 +18,7 @@
         "type": "University Project",
         "year": "2023",
         "tech": ["Java", "Multithreading"],
-        "myroles": [""],
+        "myroles": ["Programmer"],
         "contributors": [
           {
             "name": "/",
@@ -126,7 +126,7 @@
         "type": "Personal Project",
         "year": "2024",
         "tech": ["React.js", "TailWind CSS", "Firebase", "SpotifyAPI"],
-        "myroles": ["/"],
+        "myroles": ["Web Developer"],
         "contributors": [
           {
             "name": "/",
@@ -153,7 +153,7 @@
         "type": "Personal Project",
         "year": "2024",
         "tech": ["Flutter", "BLoC", "Firebase"],
-        "myroles": ["/"],
+        "myroles": ["Mobile App Developer"],
         "contributors": [
           {
             "name": "/",
@@ -207,7 +207,7 @@
         "type": "Personal Project",
         "year": "2024",
         "tech": ["Typescript", "Express.js", "Prisma", "Postman"],
-        "myroles": ["/"],
+        "myroles": ["Programmer"],
         "contributors": [
           {
             "name": "/",
@@ -306,7 +306,7 @@
       "featured": {
         "ID": 1,
         "url": "https://images.unsplash.com/photo-1426020744253-568cd6345e93?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "title": "Title of Image"
+        "title": "Bamboo Trees"
       }
     },
     "experiences": [
@@ -349,6 +349,26 @@
     ],
     "profile_picture": {
       "url": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2FIMG_20240903_233838.jpg?alt=media&token=6477a969-d220-4b22-b33d-3c5b4dd3eba3"
-    }
+    },
+    "education_history": [
+      {
+        "ID": 2,
+        "title": "BACHELOR OF COMPUTER SCIENCE",
+        "duration": "2022 - 2026",
+        "place": "BINUS University",
+        "points": [
+          "Specialization in Database Technology"
+        ]
+      },
+      {
+        "ID": 2,
+        "title": "MIPA",
+        "duration": "2019 - 2022",
+        "place": "SMAN 1 Tanjung Jabung Barat",
+        "points": [
+          "Astronomy Olympiad Team"
+        ]
+      }
+    ]
   }
   
