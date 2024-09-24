@@ -254,11 +254,6 @@
       "key": 2,
       "name": "CONTACT",
       "link": "mailto:ricotandrio@outlook.com"
-    },
-    {
-      "key": 3,
-      "name": "SOURCE CODE",
-      "link": "/404"
     }
   ],
   "resume": "",
@@ -308,6 +303,17 @@
       "title": "🎍"
     }
   },
+  "writings": [
+    {
+      "ID": 1,
+      "title": "Title",
+      "date": "Month Year",
+      "description": "N/A",
+      "image": "",
+      "type": "N/A",
+      "link": "/404"
+    }
+  ],
   "experiences": [
     {
       "ID": 3,
