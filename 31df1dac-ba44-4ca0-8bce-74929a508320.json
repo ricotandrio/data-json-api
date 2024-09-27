@@ -262,23 +262,9 @@
   "awards": {
     "list": [
       {
-        "ID": 5,
+        "ID": 3,
         "title": "Best Freshmen Partner (FP) FYP B2027 - Appreciation Day 2024",
         "year": "2024",
-        "by": "BINUS University",
-        "type": "Honor & Awards"
-      },
-      {
-        "ID": 4,
-        "title": "Scholarship Mentoring Program for Even Period 2023/2024",
-        "year": "2024",
-        "by": "BINUS University",
-        "type": "Honor & Awards"
-      },
-      {
-        "ID": 3,
-        "title": "Scholarship Mentoring Program for Odd Period 2023/2024",
-        "year": "2023",
         "by": "BINUS University",
         "type": "Honor & Awards"
       },
