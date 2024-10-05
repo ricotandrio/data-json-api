@@ -262,9 +262,23 @@
   "awards": {
     "list": [
       {
-        "ID": 3,
+        "ID": 5,
         "title": "Best Freshmen Partner (FP) FYP B2027 - Appreciation Day 2024",
         "year": "2024",
+        "by": "BINUS University",
+        "type": "Honor & Awards"
+      },
+      {
+        "ID": 4,
+        "title": "Scholarship Mentoring Program for Even Period 2023/2024",
+        "year": "2024",
+        "by": "BINUS University",
+        "type": "Honor & Awards"
+      },
+      {
+        "ID": 3,
+        "title": "Scholarship Mentoring Program for Odd Period 2023/2024",
+        "year": "2023",
         "by": "BINUS University",
         "type": "Honor & Awards"
       },
@@ -292,13 +306,23 @@
   "writings": [
     {
       "ID": 1,
-      "title": "N/A",
-      "date": "N/A",
-      "description": "",
+      "title": "Comparative Analysis of COVID-19 Classification in Indonesia with Naïve Bayes, SVM, and K-Nearest Neighbors Algorithm",
+      "date": "JUNE 2024",
+      "description": "This research is conducted to fulfill the requirement to complete the research methodology course.",
       "image": "https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?q=80&w=2006&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
       "image_by": "unsplash.com",
-      "type": "N/A",
-      "link": "/404"
+      "type": "UNIVERSITY",
+      "link": "https://ricotandrio.notion.site/Comparative-Analysis-of-COVID-19-Classification-in-Indonesia-with-Na-ve-Bayes-SVM-and-K-Nearest-Ne-1005a747949b804f968cd32e3d3385ea?pvs=74"
+    },
+    {
+      "ID": 2,
+      "title": "Connecting a Public API to Google Looker Dashboard with Google Script: A Step-by-Step Guide",
+      "date": "SEPTEMBER 2024",
+      "description": "Guide to connecting a Public API to Google Looker Dashboard ",
+      "image": "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=3600",
+      "image_by": "unsplash.com",
+      "type": "PERSONAL",
+      "link": "https://ricotandrio.notion.site/Connecting-a-Public-API-to-Google-Looker-Dashboard-with-Google-Script-A-Step-by-Step-Guide-d93b9bd77636428487d411729f36e7e7" 
     }
   ],
   "experiences": [
@@ -311,19 +335,19 @@
         "Taught Calculus by covering basic concepts such as limits, derivatives, indeterminate forms, integrals, applications of integrals, sequences, and series.",
         "Conducted weekly classes for one semester (10 sessions), with a total of 88 students attending across all sessions."
       ],
-      "type": "Honor & Awards",
+      "type": "Experience",
       "location": "Jakarta, Indonesia"
     },
     {
       "ID": 2,
-      "title": "Freshmen Partner B2027",
+      "title": "Freshmen Partner",
       "duration": "SEP 2023 - JUN 2024",
       "description": "",
       "points": [
-        "As a Freshmen Partner, I was a companion for 10 freshmen during their first year of study (two semesters).",
+        "Served as a companion for 10 freshmen during their first year of study (2 semesters) in the First Year Program (FYP) of BINUSIAN 2027.",
         "Guided and assisted freshmen in their transition from high school to university."
       ],
-      "type": "Honor & Awards",
+      "type": "Experience",
       "location": "Jakarta, Indonesia"
     },
     {
@@ -333,10 +357,10 @@
       "description": "",
       "points": [
         "Selected based on academic performance and excellence.",
-        "Provided 1-on-1 course assistance to 3 mentees over one semester.",
-        "Conducted mentoring sessions and taught courses during the odd semester based on students' requests."
+        "Provided 1-on-1 course assistance to 3 mentees to help them improve their academic performance over one semester.",
+        "Conducted mentoring sessions and taught courses during the odd semester based on students' requests, including Object-Oriented Programming, Algorithm Design & Analysis, Computational Physics, and Database Technology."
       ],
-      "type": "Honor & Awards",
+      "type": "Experience",
       "location": "Jakarta, Indonesia"
     }
   ],
