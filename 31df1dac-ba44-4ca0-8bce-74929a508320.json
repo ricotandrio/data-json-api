@@ -17,7 +17,7 @@
       "type": "University Project",
       "year": "2023",
       "tech": ["Java", "Multithreading"],
-      "myroles": ["Code"],
+      "myroles": ["Console App"],
       "contributors": [
         {
           "name": "/",
@@ -44,7 +44,7 @@
       "type": "University Project",
       "year": "2023",
       "tech": ["HTML", "CSS", "JS"],
-      "myroles": ["Code", "Design"],
+      "myroles": ["Figma Prototype", "Static Website"],
       "contributors": [
         {
           "name": "/",
@@ -71,7 +71,7 @@
       "type": "University Project",
       "year": "2023",
       "tech": ["HTML", "CSS", "JS"],
-      "myroles": ["Code", "Design"],
+      "myroles": ["Figma Prototype", "Static Website"],
       "contributors": [
         {
           "name": "/",
@@ -98,7 +98,7 @@
       "type": "University Project",
       "year": "2023",
       "tech": ["Figma"],
-      "myroles": ["Design"],
+      "myroles": ["Figma Prototype"],
       "contributors": [
         {
           "name": "/",
@@ -125,7 +125,7 @@
       "type": "Personal Project",
       "year": "2024",
       "tech": ["React.js", "TailWind CSS", "Firebase", "SpotifyAPI"],
-      "myroles": ["Code"],
+      "myroles": ["Web App"],
       "contributors": [
         {
           "name": "/",
@@ -152,7 +152,7 @@
       "type": "Personal Project",
       "year": "2024",
       "tech": ["Flutter", "BLoC", "Firebase"],
-      "myroles": ["Code", "Design"],
+      "myroles": ["Mobile App"],
       "contributors": [
         {
           "name": "/",
@@ -179,7 +179,7 @@
       "type": "University Project",
       "year": "2024",
       "tech": ["React", "Typescript", "Redux", "TailwindCSS", "NextUI", "Go", "PostgreSQL", "GORM"],
-      "myroles": ["Code", "Design"],
+      "myroles": ["Web App"],
       "contributors": [
         {
           "name": "/",
@@ -206,7 +206,7 @@
       "type": "Personal Project",
       "year": "2024",
       "tech": ["Typescript", "Express.js", "Prisma", "Postman"],
-      "myroles": ["Code"],
+      "myroles": ["API"],
       "contributors": [
         {
           "name": "/",
