@@ -1,5 +1,5 @@
 {
-  "project":[
+  "project": [
     {
       "ID": 1,
       "title": "AxForPatty",
@@ -10,22 +10,32 @@
       ],
       "desc": "This project was completed during my assistant recruitment training. The project describes a scenario where you, a full-time programmer from a small company who also takes on freelance gigs, are approached by a friend wanting to build a restaurant in your hometown. Knowing you're looking for new work, they offer you a lucrative opportunity to create a small simulation restaurant game using multithreading. This game would simulate customer behavior, including their patience levels, to help your friend understand restaurant operations.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "University Project",
       "year": "2023",
-      "tech": ["Java", "Multithreading"],
-      "myroles": ["Console App"],
+      "tech": [
+        "Java",
+        "Multithreading"
+      ],
+      "myroles": [
+        "Code"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Development",
+      "app_type": "Console Application"
     },
     {
       "ID": 2,
@@ -37,22 +47,34 @@
       ],
       "desc": "Looking at the waste problem in Indonesia, we want to create a website application that aims to help solve the waste problem by collecting waste, with a priority on household waste. Users can earn points in exchange for collecting trash, which can be used to redeem prizes.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "University Project",
       "year": "2023",
-      "tech": ["HTML", "CSS", "JS"],
-      "myroles": ["Figma Prototype", "Static Website"],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "myroles": [
+        "Code",
+        "Design"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Waste Management",
+      "app_type": "Web Application"
     },
     {
       "ID": 3,
@@ -64,22 +86,34 @@
       ],
       "desc": "JCC is a famous conference center located in Jakarta, Indonesia. JCC is one of the earliest as well as popular convention centers in Jakarta. First opened in 1974, JCC many important national and international conference, exhibition, fair, indoor sports, and musical concerts were held at JCC including 11th Non-Aligned Movement Conference and Asian-African Conference. It is a very venue place throughout the year. JCC is currently planning to create a website for their conference center services. So JCC can reach their goal to become an international level conference center in Indonesia. So, the JCC website need to have simple and elegant design. To achieve that, JCC needs to create a website prototype and company website that represents the JCC image. So, JCC entrusts you as a web designer to design their website prototypes and create a company website.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "University Project",
       "year": "2023",
-      "tech": ["HTML", "CSS", "JS"],
-      "myroles": ["Figma Prototype", "Static Website"],
+      "tech": [
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "myroles": [
+        "Code",
+        "Design"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Business",
+      "app_type": "Web Application"
     },
     {
       "ID": 4,
@@ -88,25 +122,34 @@
       "live": "/404",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fcalm.png?alt=media&token=140678a7-6012-4121-a79f-86bb1b6b64c7"
-      ], 
+      ],
       "desc": "This website design is created for my Human and Computer Interaction course exam. The website aims to provide online counseling sessions with professional psychologists or psychiatrists through 'Calm.' Targeting children, adolescents, and adults, the application seeks to facilitate mental healing and support self-help initiatives. By offering a digital platform for mental health care, 'Calm' endeavors to mitigate the adverse psychological impacts of technology and foster a healthier digital environment for users.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "University Project",
       "year": "2023",
-      "tech": ["Figma"],
-      "myroles": ["Figma Prototype"],
+      "tech": [
+        "Figma"
+      ],
+      "myroles": [
+        "Design"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Health",
+      "app_type": "Figma Design Prototype"
     },
     {
       "ID": 5,
@@ -118,22 +161,34 @@
       ],
       "desc": "My fun project, a Spotify clone featuring CRUD operations, was created using React.js and Tailwind CSS. This project utilizes the Spotify API to retrieve and display specific data, while also use Firebase to store account progress. It represents a creative endeavor that allowed me to replicate some of Spotify's functionalities for learning and practice. By leveraging React.js and Tailwind CSS, I've developed a user interface that closely resembles Spotify's design, while utilizing the Spotify API to access relevant information.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "Personal Project",
       "year": "2024",
-      "tech": ["React.js", "TailWind CSS", "Firebase", "SpotifyAPI"],
-      "myroles": ["Web App"],
+      "tech": [
+        "React.js",
+        "TailWind CSS",
+        "Firebase",
+        "SpotifyAPI"
+      ],
+      "myroles": [
+        "Code"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Entertainment",
+      "app_type": "Web Application"
     },
     {
       "ID": 6,
@@ -145,22 +200,34 @@
       ],
       "desc": "This fun project represents my journey of learning Flutter with BLoC as state management. It's a mobile app designed for managing expenses and incomes, built using Flutter. Firebase handles authentication, Firestore serves as the database, and BLoC manages the state.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "Personal Project",
       "year": "2024",
-      "tech": ["Flutter", "BLoC", "Firebase"],
-      "myroles": ["Mobile App"],
+      "tech": [
+        "Flutter",
+        "BLoC",
+        "Firebase"
+      ],
+      "myroles": [
+        "Code",
+        "Design"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Development",
+      "app_type": "Mobile Application"
     },
     {
       "ID": 7,
@@ -172,22 +239,39 @@
       ],
       "desc": "This project is part of the Software Engineering course. In this project, I contributed as a UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion. Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "University Project",
       "year": "2024",
-      "tech": ["React", "Typescript", "Redux", "TailwindCSS", "NextUI", "Go", "PostgreSQL", "GORM"],
-      "myroles": ["Web App"],
+      "tech": [
+        "React",
+        "Typescript",
+        "Redux",
+        "TailwindCSS",
+        "NextUI",
+        "Go",
+        "PostgreSQL",
+        "GORM"
+      ],
+      "myroles": [
+        "Code",
+        "Design"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Education",
+      "app_type": "Web Application"
     },
     {
       "ID": 8,
@@ -199,22 +283,112 @@
       ],
       "desc": "The Fake Payment API offers fake payment information for application prototyping purposes. This API facilitates the generation of QR code payments.",
       "description": {
-          "what": "",
-          "why": "",
-          "how": ""
+        "what": "",
+        "why": "",
+        "how": ""
       },
       "type": "Personal Project",
       "year": "2024",
-      "tech": ["Typescript", "Express.js", "Prisma", "Postman"],
-      "myroles": ["API"],
+      "tech": [
+        "Typescript",
+        "Express.js",
+        "Prisma",
+        "Postman"
+      ],
+      "myroles": [
+        "Code"
+      ],
       "contributors": [
         {
           "name": "/",
-          "roles": ["/"],
+          "roles": [
+            "/"
+          ],
           "url": "/"
         }
       ],
-      "status": "Finished"
+      "status": "Finished",
+      "featured": "false",
+      "domain": "Development",
+      "app_type": "Web API"
+    },
+    {
+      "ID": 9,
+      "title": "BisaBeli",
+      "link": "https://bisabeli.webflow.io/",
+      "live": "https://bisabeli.webflow.io/",
+      "image": [
+        "https://cdn.dribbble.com/userupload/16965553/file/original-673d20ae530f36d61f3d9c7d7f40daac.png",
+        "https://cdn.dribbble.com/userupload/17482982/file/original-3a087a2bfaba60bc5e05cfcabc0cfe4d.png",
+        "https://cdn.dribbble.com/userupload/17414766/file/original-5d6df56825433bf8129f2c2147a1a900.png"
+      ],
+      "desc": "BisaBeli is an online platform designed to help users find and purchase products that are difficult to find in local marketplaces. The idea is to create a marketplace where users can make requests for specific items they want to buy.",
+      "description": {
+        "what": "",
+        "why": "",
+        "how": ""
+      },
+      "type": "University Project",
+      "year": "2024",
+      "tech": [
+        "Figma"
+      ],
+      "myroles": [
+        "Design"
+      ],
+      "contributors": [
+        {
+          "name": "/",
+          "roles": [
+            "/"
+          ],
+          "url": "/"
+        }
+      ],
+      "status": "Finished",
+      "featured": "false",
+      "domain": "E-commerce",
+      "app_type": "Figma Design Prototype"
+    },
+    {
+      "ID": 10,
+      "title": "Freshall",
+      "link": "https://github.com/freshall-id",
+      "live": "https://github.com/freshall-id",
+      "image": [
+        "https://cdn.dribbble.com/userupload/16998146/file/original-120ed01cfb5c9963194d58cfb8efaedb.png",
+        "https://cdn.dribbble.com/userupload/31638399/file/original-743b53e5762dd493262f130554e3e0eb.png",
+        "https://cdn.dribbble.com/userupload/31638400/file/original-1e1854a217f57439c2806aec64e802cb.png"
+      ],
+      "desc": "FRESHALL is a digital fresh market focused on providing fresh products such as fruits, vegetables, and meat from local farmers to consumers. The main idea is to offer a convenient way for customers to access high-quality fruits, vegetables, and other fresh items, ensuring that they receive products that are both healthy and flavorful.",
+      "description": {
+        "what": "",
+        "why": "",
+        "how": ""
+      },
+      "type": "University Project",
+      "year": "2024",
+      "tech": [
+        "Laravel",
+        "MySQL",
+        "Bootstrap 5"
+      ],
+      "myroles": [
+        "Code"
+      ],
+      "contributors": [
+        {
+          "name": "/",
+          "roles": [
+            "/"
+          ],
+          "url": "/"
+        }
+      ],
+      "status": "Finished",
+      "featured": "false",
+      "domain": "E-commerce",
+      "app_type": "Web Application"
     }
   ],
   "textabout": " I am currently pursuing a bachelor's degree in Computer Science at BINUS University, specializing in database technology. I have a strong interest in programming and am eager to explore new opportunities in the tech world.",
@@ -226,34 +400,34 @@
     "dribbble": "https://dribbble.com/ricotandrio"
   },
   "socials": [
-      {
-          "key": 1,
-          "name": "LinkedIn",
-          "url": "https://www.linkedin.com/in/ricotandrio/"
-      },
-      {
-          "key": 2,
-          "name": "GitHub",
-          "url": "https://github.com/ricotandrio/"
-      },
-      {
-          "key": 4,
-          "name": "Dribbble",
-          "url": "https://dribbble.com/ricotandrio"
-      }
+    {
+      "key": 1,
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ricotandrio/"
+    },
+    {
+      "key": 2,
+      "name": "GitHub",
+      "url": "https://github.com/ricotandrio/"
+    },
+    {
+      "key": 4,
+      "name": "Dribbble",
+      "url": "https://dribbble.com/ricotandrio"
+    }
   ],
   "year": "2024",
   "email": "ricotandrio@outlook.com",
   "navigation": [
-    { 
-      "key": 1, 
-      "name": "HOME", 
-      "link": "/" 
+    {
+      "key": 1,
+      "name": "HOME",
+      "link": "/"
     },
     {
       "key": 2,
       "name": "CONTACT",
-      "link": "mailto:ricotandrio@outlook.com"
+      "link": "/contact"
     }
   ],
   "resume": "",
@@ -322,7 +496,7 @@
       "image": "https://images.unsplash.com/photo-1434626881859-194d67b2b86f?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=3600",
       "image_by": "unsplash.com",
       "type": "PERSONAL",
-      "link": "https://ricotandrio.notion.site/Connecting-a-Public-API-to-Google-Looker-Dashboard-with-Google-Script-A-Step-by-Step-Guide-d93b9bd77636428487d411729f36e7e7" 
+      "link": "https://ricotandrio.notion.site/Connecting-a-Public-API-to-Google-Looker-Dashboard-with-Google-Script-A-Step-by-Step-Guide-d93b9bd77636428487d411729f36e7e7"
     }
   ],
   "experiences": [
@@ -336,6 +510,7 @@
         "Conducted weekly classes for one semester (10 sessions), with a total of 88 students attending across all sessions."
       ],
       "type": "Experience",
+      "company": "BINUS UNIVERSITY",
       "location": "Jakarta, Indonesia"
     },
     {
@@ -348,6 +523,7 @@
         "Guided and assisted freshmen in their transition from high school to university."
       ],
       "type": "Experience",
+      "company": "BINUS UNIVERSITY",
       "location": "Jakarta, Indonesia"
     },
     {
@@ -361,6 +537,7 @@
         "Conducted mentoring sessions and taught courses during the odd semester based on students' requests, including Object-Oriented Programming, Algorithm Design & Analysis, Computational Physics, and Database Technology."
       ],
       "type": "Experience",
+      "company": "BINUS UNIVERSITY",
       "location": "Jakarta, Indonesia"
     }
   ],
