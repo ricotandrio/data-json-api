@@ -501,6 +501,17 @@
   ],
   "experiences": [
     {
+      "ID": 4,
+      "title": "Developer",
+      "duration": "MAR 2025 - DEC 2025",
+      "description": "",
+      "points": [
+      ],
+      "type": "Experience",
+      "company": "APPLE DEVELOPER ACADEMY @ BINUS",
+      "location": "Tangerang, Indonesia"
+    },
+    {
       "ID": 3,
       "title": "Scholarship Tutor",
       "duration": "FEB 2024 - JUN 2024",
