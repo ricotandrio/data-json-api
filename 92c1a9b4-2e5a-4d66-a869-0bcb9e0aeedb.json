@@ -3,6 +3,7 @@
     {
       "ID": 1,
       "title": "AxForPatty",
+      "repository": "https://github.com/ricotandrio/axforpatty",
       "link": "https://github.com/ricotandrio/axforpatty",
       "live": "/404",
       "image": [
@@ -40,6 +41,7 @@
     {
       "ID": 2,
       "title": "Bersihkan",
+      "repository": "https://github.com/ricotandrio/bersihkan.app",
       "link": "https://github.com/ricotandrio/bersihkan.app",
       "live": "https://ricotandrio.github.io/bersihkan.app/",
       "image": [
@@ -79,7 +81,8 @@
     {
       "ID": 3,
       "title": "JCC",
-      "link": "https://github.com/ricotandrio/jcc-project",
+      "repository": "https://github.com/ricotandrio/jcc-project",
+      "link": "",
       "live": "https://ricotandrio.github.io/jcc-project/",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fjcc.png?alt=media&token=95a4db93-fa73-41a4-9728-0dbf5c4a9c6e"
@@ -118,6 +121,7 @@
     {
       "ID": 4,
       "title": "Calm",
+      "repository": "",
       "link": "https://www.figma.com/file/0xHDfbNbEdWiqCmgAd6hJo/CALM?type=design&node-id=0%3A1&mode=design&t=Fn1w1Sbs4jzpk6FS-1",
       "live": "/404",
       "image": [
@@ -154,6 +158,7 @@
     {
       "ID": 5,
       "title": "Spotify Clone",
+      "repository": "https://github.com/ricotandrio/clone-spotify",
       "link": "https://github.com/ricotandrio/clone-spotify",
       "live": "https://clone-spotify-deployment.netlify.app",
       "image": [
@@ -193,8 +198,9 @@
     {
       "ID": 6,
       "title": "Wealth Watcher",
+      "repository": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
       "link": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
-      "live": "/404",
+      "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fwealthwatcher.png?alt=media&token=1518c829-4394-4cb4-a66e-d745f8a34a22"
       ],
@@ -232,6 +238,7 @@
     {
       "ID": 7,
       "title": "Meja Belajar",
+      "repository": "https://github.com/Meja-Belajar",
       "link": "https://github.com/Meja-Belajar",
       "live": "https://meja-belajar.github.io/mejabelajar-web/",
       "image": [
@@ -276,6 +283,7 @@
     {
       "ID": 8,
       "title": "Fake Payment API",
+      "repository": "https://github.com/ricotandrio/fake-payment-api",
       "link": "https://github.com/ricotandrio/fake-payment-api",
       "live": "https://documenter.getpostman.com/view/34411247/2sA3JJ82nT",
       "image": [
@@ -315,6 +323,7 @@
     {
       "ID": 9,
       "title": "BisaBeli",
+      "repository": "",
       "link": "https://bisabeli.webflow.io/",
       "live": "https://bisabeli.webflow.io/",
       "image": [
@@ -353,8 +362,9 @@
     {
       "ID": 10,
       "title": "Freshall",
+      "repository": "https://github.com/freshall-id",
       "link": "https://github.com/freshall-id",
-      "live": "https://github.com/freshall-id",
+      "live": "",
       "image": [
         "https://cdn.dribbble.com/userupload/16998146/file/original-120ed01cfb5c9963194d58cfb8efaedb.png",
         "https://cdn.dribbble.com/userupload/31638399/file/original-743b53e5762dd493262f130554e3e0eb.png",
@@ -393,13 +403,14 @@
         {
       "ID": 11,
       "title": "GOParkin9",
+      "repository": "https://github.com/ricotandrio/C8S2-ExperienceChallenge-GOParkin9",
       "link": "https://github.com/ricotandrio/C8S2-ExperienceChallenge-GOParkin9",
-      "live": "https://github.com/ricotandrio/C8S2-ExperienceChallenge-GOParkin9",
+      "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fgoparkin9.png?alt=media&token=0fba5695-630a-4fc2-8e26-2db5d45d81a2",
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fgoparkin9-promotion.png?alt=media&token=68cf86b3-8d42-4f56-9979-5a5d9f4add39"
       ],
-      "desc": "When Angela, the Office Newcomer finished her work that day, she said goodbye to her coworkers and went directly to the parking area after office hours becau﻿se she wanted to go home as soon as possible. She forgot where did she park the vehicle. She took a photo of her parked vehicle environment to know where did she parked the vehicle but it takes a long time to find it as she still unfamiliar with the parking area. Moreover, the parking area sign does give information about exit or entry gate but there is no clear guidance how to get to the destination. <br /> The solution to this problem is GOParkin9, an iOS application built using SwiftUI and CoreLocation. The app includes features that allow Angela to store image of vehicle and location where the photo is taken so it will ensure the photo is not mixed with﻿ other photo and allow Angela to navigate to their vehicle position directly.",
+      "desc": "Newcomers at Green Office Park often forget where they parked their vehicles after work. While some take photos to remember, these images get lost among daily photos, making retrieval difficult and time-consuming. <br/><br/>GOParkin9 is an iOS application that allows users to quickly snap a photo and store its location upon arrival. When returning, the app helps users navigate back to their vehicle using a compass-guided interface and audio cues. <br/><br/>During this project I <b>developed</b> navigation features using CoreLocation and AVFoundation to provide directional and audio-based guidance to the vehicle and <b>implemented</b> WidgetKit functionality to enable users to quickly capture a photo and location directly from the lock screen or home screen, based on feedback that opening the full app felt slow. <br/><br/>The project was showcased at an internal exhibition, where the majority of attendees reported a smooth and intuitive experience with the app.",
       "description": {
         "what": "",
         "why": "",
@@ -408,7 +419,7 @@
       "type": "Apple Developer Academy",
       "year": "2025",
       "tech": [
-        "SwiftUI"
+        "SwiftUI, SwiftData, CoreLocation, AVFoundation"
       ],
       "myroles": [
         "Code"
@@ -425,18 +436,19 @@
       "status": "Finished",
       "featured": "false",
       "domain": "Utility",
-      "app_type": "Mobile Application"
+      "app_type": "iOS Application"
     },
     {
       "ID": 12,
       "title": "Toonar: Guitar Tuner",
-      "link": "https://github.com/ricotandrio/toonar-discussion",
-      "live": "https://github.com/ricotandrio/toonar-discussion",
+      "repository": "https://github.com/ricotandrio/toonar-discussion",
+      "link": "",
+      "live": "https://apps.apple.com/us/app/toonar-guitar-tuner/id6746668229",
       "image": [
         "https://cdn.dribbble.com/userupload/43446415/file/original-fb05a158ece3bddedbf42a1fde9372ac.png",
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Ftoonar-promotion.png?alt=media&token=2c8d387b-25a3-4e46-9dae-e9a98c023646"
       ],
-      "desc": "Toonar is a native iOS digital tuner app offering free access to multiple tunings and instruments. Customize your experience by adding your own tunings easily. Perfect for every musician who wants precise and flexible tuning on the go!",
+      "desc": "Toonar is a native iOS digital tuner app designed for musicians who need precise and flexible tuning on the go. It provides free access to various instrument tunings, including alternative tunings, with support for creating and managing custom tuning presets.<br/><br/>This personal project began as an experiment in pitch detection and real-time audio processing on iOS. Through iterative research, design, and development, it evolved into a fully functional and polished app.<br/><br/>What have I done in this project:<br/>- Built core tuning functionality using AVFoundation for audio input<br/>- Implemented frequency detection using Fast Fourier Transform (FFT), optimized with Accelerate<br/>- Created customizable tuning presets and instrument selection using CoreData<br/>- Designed a clean and responsive UI with SwiftUI for broad accessibility<br/><br/>Successfully published on the App Store. The app accurately detects musical notes above ~70Hz; accuracy below this threshold is limited due to microphone and signal processing algorithm constraints common on mobile devices.",
       "description": {
         "what": "",
         "why": "",
@@ -445,7 +457,10 @@
       "type": "Personal Project",
       "year": "2025",
       "tech": [
-        "SwiftUI"
+        "SwiftUI",
+        "CoreData",
+        "AVFoundation",
+        "Accelerate"
       ],
       "myroles": [
         "Code"
@@ -462,18 +477,19 @@
       "status": "Finished",
       "featured": "false",
       "domain": "Music",
-      "app_type": "Mobile Application"
+      "app_type": "iOS Application"
     },
         {
       "ID": 13,
       "title": "LeafLens",
+      "repository": "https://github.com/lariach/PlantDiseaseDetector",
       "link": "https://github.com/lariach/PlantDiseaseDetector",
-      "live": "https://github.com/lariach/PlantDiseaseDetector",
+      "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fleaf-lens.png?alt=media&token=bf5ba594-3d14-467f-b4bb-cdd17b0d17f3",
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fleaflens-promotion.png?alt=media&token=395ee616-1fbf-4963-93fc-07f0e6bcad24"
       ],
-      "desc": "With LeafLens, plant owners can diagnosis their plant diseseas simply by just snapping a picture of the plant's leaf and app will classify whether the plant is healthy or affected by a disease, such as Rust, Powdery, Aphid, Leaf Spot, Sunburn, or Aphid.",
+      "desc": "LeafLens is an iOS application that enables plant owners to quickly diagnose plant diseases by simply snapping a photo of a leaf. The app uses machine learning to classify whether a plant is healthy or affected by a condition such as Rust, Powdery Mildew, Aphids, Leaf Spot, or Sunburn. <br></br>The project was developed to explore practical applications of machine learning in consumer-level plant care. It aims to make plant disease detection more accessible and immediate for home gardeners and small-scale farmers.<br/><br/>I contributed to this app by:<br/>- Trained a custom image classification model using CreateML, optimized for on-device inference<br/>- Integrated the model into the app using CoreML<br/>- Fix several UI issue in the app<br/><br/>The app can accurately classify leaf conditions based on photos taken in natural lighting. Delivered as a functional working app to external audience.",
       "description": {
         "what": "",
         "why": "",
@@ -483,6 +499,8 @@
       "year": "2025",
       "tech": [
         "SwiftUI",
+        "SwiftData",
+        "AVFoundation",
         "CoreML",
         "YOLOv8M"
       ],
@@ -501,7 +519,7 @@
       "status": "Finished",
       "featured": "false",
       "domain": "AI/ML Tools",
-      "app_type": "Mobile Application"
+      "app_type": "iOS Application"
     }
   ],
   "textabout": "I’m a developer passionate about turning ideas into reality through code and creativity. I focus on creating apps that balance great design with strong performance and usability. <br /><br />I’m currently a third-year Computer Science student at BINUS University, specializing in database technology. As part of Cohort 8 at the Apple Developer Academy, I’m deeply involved in building many apps using Swift, working on different user stories and real-world projects across various teams. <br /><br />Previously, I served as a mentor and tutor through my scholarship program, where I helped guide and support others in their learning journeys.",
@@ -596,7 +614,7 @@
     }
   },
   "latest_works": [
-        {
+    {
       "ID": 1,
       "title": "Toonar: Guitar Tuner",
       "date": "JUNE 2025",
