@@ -244,7 +244,7 @@
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fmejabelajar.png?alt=media&token=696b4d4b-acf5-4e4c-b099-3f67a9df1222"
       ],
-      "desc": "This project is part of the Software Engineering course. In this project, I contributed as a UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion. Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
+      "desc": "This project is part of the Software Engineering course. In this project, I contributed as a UI/UX Designer and Front End Developer, utilizing several technologies such as Figma, React, Typescript, TailwindCSS, NextUI, and Framer Motion.<br/><br/> Meja Belajar is a web application designed to facilitate university students in becoming mentors or mentees. Mentors are students with excellent academic performance who assist other students in enhancing their academic excellence. This application will offer features to connect mentors with mentees, fostering a supportive learning environment within the university community.",
       "description": {
         "what": "",
         "why": "",
@@ -284,12 +284,12 @@
       "ID": 8,
       "title": "Fake Payment API",
       "repository": "https://github.com/ricotandrio/fake-payment-api",
-      "link": "https://github.com/ricotandrio/fake-payment-api",
+      "link": "",
       "live": "https://documenter.getpostman.com/view/34411247/2sA3JJ82nT",
       "image": [
         "https://images.unsplash.com/photo-1690585703267-de31ea667ef0?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
       ],
-      "desc": "The Fake Payment API offers fake payment information for application prototyping purposes. This API facilitates the generation of QR code payments.",
+      "desc": "The Fake Payment API provides simulated payment data for use in application prototyping. It facilitates the generation of QR code-based payment information to help developers test payment flows without relying on real payment services.<br/><br/>This project was born out of a recurring need during my portfolio-building phase, where I often struggled to simulate payment features effectively. To address that, I built this API using Node.js, TypeScript, and the Express framework.<br/><br/>All documentation is available on Postman for easy reference and testing.",
       "description": {
         "what": "",
         "why": "",
