@@ -4,7 +4,7 @@
       "ID": 1,
       "title": "AxForPatty",
       "repository": "https://github.com/ricotandrio/axforpatty",
-      "link": "https://github.com/ricotandrio/axforpatty",
+      "figma": "",
       "live": "/404",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Faxforpatty.png?alt=media&token=f7ece095-82d5-4155-ae85-2a20df17f996"
@@ -42,7 +42,7 @@
       "ID": 2,
       "title": "Bersihkan",
       "repository": "https://github.com/ricotandrio/bersihkan.app",
-      "link": "https://github.com/ricotandrio/bersihkan.app",
+      "figma": "",
       "live": "https://ricotandrio.github.io/bersihkan.app/",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fbersihkan-4%3A3.png?alt=media&token=a7486dba-df51-45b0-87d1-a6cbd96fa73b"
@@ -82,7 +82,7 @@
       "ID": 3,
       "title": "JCC",
       "repository": "https://github.com/ricotandrio/jcc-project",
-      "link": "",
+      "figma": "https://www.figma.com/file/dwePzA54EVD01Mf9vdggS7/JCC_Prototype?type=design&node-id=0%3A1&mode=design&t=LEVxaecoHgMFVqaR-1",
       "live": "https://ricotandrio.github.io/jcc-project/",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fjcc.png?alt=media&token=95a4db93-fa73-41a4-9728-0dbf5c4a9c6e"
@@ -122,7 +122,7 @@
       "ID": 4,
       "title": "Calm",
       "repository": "",
-      "link": "https://www.figma.com/file/0xHDfbNbEdWiqCmgAd6hJo/CALM?type=design&node-id=0%3A1&mode=design&t=Fn1w1Sbs4jzpk6FS-1",
+      "figma": "https://www.figma.com/file/0xHDfbNbEdWiqCmgAd6hJo/CALM?type=design&node-id=0%3A1&mode=design&t=Fn1w1Sbs4jzpk6FS-1",
       "live": "/404",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fcalm.png?alt=media&token=140678a7-6012-4121-a79f-86bb1b6b64c7"
@@ -159,7 +159,7 @@
       "ID": 5,
       "title": "Spotify Clone",
       "repository": "https://github.com/ricotandrio/clone-spotify",
-      "link": "https://github.com/ricotandrio/clone-spotify",
+      "figma": "https://github.com/ricotandrio/clone-spotify",
       "live": "https://clone-spotify-deployment.netlify.app",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fspotify-clone.png?alt=media&token=89ec51f5-93dd-4394-942f-f5f6ebd886dd"
@@ -199,7 +199,7 @@
       "ID": 6,
       "title": "Wealth Watcher",
       "repository": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
-      "link": "https://github.com/ricotandrio/wealthwatcher-mobile-app",
+      "figma": "",
       "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fwealthwatcher.png?alt=media&token=1518c829-4394-4cb4-a66e-d745f8a34a22"
@@ -239,7 +239,7 @@
       "ID": 7,
       "title": "Meja Belajar",
       "repository": "https://github.com/Meja-Belajar",
-      "link": "https://github.com/Meja-Belajar",
+      "figma": "",
       "live": "https://meja-belajar.github.io/mejabelajar-web/",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fmejabelajar.png?alt=media&token=696b4d4b-acf5-4e4c-b099-3f67a9df1222"
@@ -284,7 +284,7 @@
       "ID": 8,
       "title": "Fake Payment API",
       "repository": "https://github.com/ricotandrio/fake-payment-api",
-      "link": "",
+      "figma": "",
       "live": "https://documenter.getpostman.com/view/34411247/2sA3JJ82nT",
       "image": [
         "https://images.unsplash.com/photo-1690585703267-de31ea667ef0?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
@@ -324,7 +324,7 @@
       "ID": 9,
       "title": "BisaBeli",
       "repository": "",
-      "link": "https://bisabeli.webflow.io/",
+      "figma": "",
       "live": "https://bisabeli.webflow.io/",
       "image": [
         "https://cdn.dribbble.com/userupload/16965553/file/original-673d20ae530f36d61f3d9c7d7f40daac.png",
@@ -363,7 +363,7 @@
       "ID": 10,
       "title": "Freshall",
       "repository": "https://github.com/freshall-id",
-      "link": "https://github.com/freshall-id",
+      "figma": "",
       "live": "",
       "image": [
         "https://cdn.dribbble.com/userupload/16998146/file/original-120ed01cfb5c9963194d58cfb8efaedb.png",
@@ -404,7 +404,7 @@
       "ID": 11,
       "title": "GOParkin9",
       "repository": "https://github.com/ricotandrio/C8S2-ExperienceChallenge-GOParkin9",
-      "link": "https://github.com/ricotandrio/C8S2-ExperienceChallenge-GOParkin9",
+      "link": "",
       "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fgoparkin9.png?alt=media&token=0fba5695-630a-4fc2-8e26-2db5d45d81a2",
@@ -448,7 +448,7 @@
         "https://cdn.dribbble.com/userupload/43446415/file/original-fb05a158ece3bddedbf42a1fde9372ac.png",
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Ftoonar-promotion.png?alt=media&token=2c8d387b-25a3-4e46-9dae-e9a98c023646"
       ],
-      "desc": "Toonar is a native iOS digital tuner app designed for musicians who need precise and flexible tuning on the go. It provides free access to various instrument tunings, including alternative tunings, with support for creating and managing custom tuning presets.<br/><br/>This personal project began as an experiment in pitch detection and real-time audio processing on iOS. Through iterative research, design, and development, it evolved into a fully functional and polished app.<br/><br/>What have I done in this project:<br/>- Built core tuning functionality using AVFoundation for audio input<br/>- Implemented frequency detection using Fast Fourier Transform (FFT), optimized with Accelerate<br/>- Created customizable tuning presets and instrument selection using CoreData<br/>- Designed a clean and responsive UI with SwiftUI for broad accessibility<br/><br/>Successfully published on the App Store. The app accurately detects musical notes above ~70Hz; accuracy below this threshold is limited due to microphone and signal processing algorithm constraints common on mobile devices.",
+      "desc": "Toonar is a native iOS digital tuner app designed for musicians who need precise and flexible tuning on the go. It provides free access to various instrument tunings, including alternative tunings, with support for creating and managing custom tuning presets.<br/><br/>This personal project began as an experiment in pitch detection and real-time audio processing on iOS. Through iterative research, design, and development, it evolved into a fully functional and polished app.<br/><br/>What have I done in this project:<br/>- Built core tuning functionality using AVFoundation for audio input.<br/>- Implemented frequency detection using Fast Fourier Transform (FFT), optimized with Accelerate.<br/>- Created customizable tuning presets and instrument selection using CoreData.<br/>- Designed a clean and responsive UI with SwiftUI for broad accessibility.<br/><br/>Successfully published on the App Store. The app accurately detects musical notes above ~70Hz; accuracy below this threshold is limited due to microphone and signal processing algorithm constraints common on mobile devices.",
       "description": {
         "what": "",
         "why": "",
@@ -483,13 +483,13 @@
       "ID": 13,
       "title": "LeafLens",
       "repository": "https://github.com/lariach/PlantDiseaseDetector",
-      "link": "https://github.com/lariach/PlantDiseaseDetector",
+      "figma": "",
       "live": "",
       "image": [
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fleaf-lens.png?alt=media&token=bf5ba594-3d14-467f-b4bb-cdd17b0d17f3",
         "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Fleaflens-promotion.png?alt=media&token=395ee616-1fbf-4963-93fc-07f0e6bcad24"
       ],
-      "desc": "LeafLens is an iOS application that enables plant owners to quickly diagnose plant diseases by simply snapping a photo of a leaf. The app uses machine learning to classify whether a plant is healthy or affected by a condition such as Rust, Powdery Mildew, Aphids, Leaf Spot, or Sunburn. <br></br>The project was developed to explore practical applications of machine learning in consumer-level plant care. It aims to make plant disease detection more accessible and immediate for home gardeners and small-scale farmers.<br/><br/>I contributed to this app by:<br/>- Trained a custom image classification model using CreateML, optimized for on-device inference<br/>- Integrated the model into the app using CoreML<br/>- Fix several UI issue in the app<br/><br/>The app can accurately classify leaf conditions based on photos taken in natural lighting. Delivered as a functional working app to external audience.",
+      "desc": "LeafLens is an iOS application that enables plant owners to quickly diagnose plant diseases by simply snapping a photo of a leaf. The app uses machine learning to classify whether a plant is healthy or affected by a condition such as Rust, Powdery Mildew, Aphids, Leaf Spot, or Sunburn. <br></br>The project was developed to explore practical applications of machine learning in consumer-level plant care. It aims to make plant disease detection more accessible and immediate for home gardeners and small-scale farmers.<br/><br/>I contributed to this app by:<br/>- Trained a custom image classification model using CreateML, optimized for on-device inference.<br/>- Integrated the model into the app using CoreML.<br/>- Fix several UI issue in the app.<br/><br/>The app can accurately classify leaf conditions based on photos taken in natural lighting. Delivered as a functional working app to external audience.",
       "description": {
         "what": "",
         "why": "",
@@ -522,48 +522,10 @@
       "app_type": "iOS Application"
     }
   ],
-  "textabout": "I’m a developer passionate about turning ideas into reality through code and creativity. I focus on creating apps that balance great design with strong performance and usability. <br /><br />I’m currently a third-year Computer Science student at BINUS University, specializing in database technology. As part of Cohort 8 at the Apple Developer Academy, I’m deeply involved in building many apps using Swift, working on different user stories and real-world projects across various teams. <br /><br />Previously, I served as a mentor and tutor through my scholarship program, where I helped guide and support others in their learning journeys.",
-  "texthome": "Hello! 👋 I'm currently a second-year student majoring in Computer Science at Bina Nusantara University.",
-  "social": {
-    "linkedin": "https://www.linkedin.com/in/ricotandrio/",
-    "github": "https://github.com/ricotandrio",
-    "hackerrank": "https://www.hackerrank.com/ricotandrio",
-    "dribbble": "https://dribbble.com/ricotandrio"
-  },
-  "socials": [
-    {
-      "key": 1,
-      "name": "LinkedIn",
-      "url": "https://www.linkedin.com/in/ricotandrio/"
-    },
-    {
-      "key": 2,
-      "name": "GitHub",
-      "url": "https://github.com/ricotandrio/"
-    },
-    {
-      "key": 4,
-      "name": "Dribbble",
-      "url": "https://dribbble.com/ricotandrio"
-    }
-  ],
+  "textabout": "I am a developer with a strong passion for transforming ideas into functional and meaningful digital solutions through code and creativity. My work focuses on developing applications that strike a balance between aesthetic design, high performance, and user-friendly interfaces.<br/><br/> Currently, I am a third-year Computer Science student at BINUS University, with a concentration in database technology. I am also a member of Cohort 8 at the Apple Developer Academy, where I actively contribute to the development of multiple applications using Swift. This experience involves collaborating with diverse teams to implement user stories and deliver real-world software projects.<br/><br/>In the past, I have served as a mentor and tutor as part of my scholarship program, where I provided academic guidance and support to fellow students throughout their learning journeys.",
   "year": "2025",
   "email": "ricotandrio@outlook.com",
-  "navigation": [
-    {
-      "key": 1,
-      "name": "HOME",
-      "link": "/"
-    },
-    {
-      "key": 2,
-      "name": "CONTACT",
-      "link": "/contact"
-    }
-  ],
   "resume": "",
-  "marquee": "Hello World Hello World Hello World",
-  "status": "Second Year Computer Science Student",
   "awards": {
     "list": [
       {
@@ -613,18 +575,6 @@
       "title": "🎍"
     }
   },
-  "latest_works": [
-    {
-      "ID": 1,
-      "title": "Toonar: Guitar Tuner",
-      "date": "JUNE 2025",
-      "description": "This research is conducted to fulfill the requirement to complete the research methodology course.",
-      "image": "https://firebasestorage.googleapis.com/v0/b/publicpromote-d7d06.appspot.com/o/personal-project%2Ftoonar-promotion.png?alt=media&token=2c8d387b-25a3-4e46-9dae-e9a98c023646",
-      "image_by": "",
-      "type": "PERSONAL",
-      "link": "https://apps.apple.com/us/app/toonar-guitar-tuner/id6746668229"
-    }
-  ],
   "writings": [
     {
       "ID": 1,
