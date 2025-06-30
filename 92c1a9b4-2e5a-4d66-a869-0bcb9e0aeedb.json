@@ -525,7 +525,8 @@
   "textabout": "I am a developer with a strong passion for transforming ideas into functional and meaningful digital solutions through code and creativity. My work focuses on developing applications that strike a balance between aesthetic design, high performance, and user-friendly interfaces.<br/><br/> Currently, I am a third-year Computer Science student at BINUS University, with a concentration in database technology. I am also a member of Cohort 8 at the Apple Developer Academy, where I actively contribute to the development of multiple applications using Swift. This experience involves collaborating with diverse teams to implement user stories and deliver real-world software projects.<br/><br/>In the past, I have served as a mentor and tutor as part of my scholarship program, where I provided academic guidance and support to fellow students throughout their learning journeys.",
   "year": "2025",
   "email": "ricotandrio@outlook.com",
-  "resume": "",
+  "resume": "/404",
+  "archives": "https://67b566e34278130008d2adab--ricotandrio.netlify.app/",
   "awards": {
     "list": [
       {
@@ -534,7 +535,7 @@
         "year": "2024",
         "by": "BINUS University",
         "type": "Honor & Awards",
-        "link": ""
+        "link": "https://drive.google.com/file/d/1x9nZMnwqt4bRVwAzIiyKOmS9go5gXx57/view"
       },
       {
         "ID": 4,
@@ -542,7 +543,7 @@
         "year": "2024",
         "by": "BINUS University",
         "type": "Honor & Awards",
-        "link": ""
+        "link": "https://drive.google.com/file/d/1fL92qE19tLRxaOtroA8u-ehuoT4N6Enw/view"
       },
       {
         "ID": 3,
@@ -550,7 +551,7 @@
         "year": "2023",
         "by": "BINUS University",
         "type": "Honor & Awards",
-        "link": ""
+        "link": "https://drive.google.com/file/d/1rWfNK_MsWiLfXlBTezDwc0zBFaWUoMi3/view"
       },
       {
         "ID": 2,
@@ -558,7 +559,7 @@
         "year": "2021",
         "by": "Pusat Prestasi Nasional",
         "type": "Honor & Awards",
-        "link": ""
+        "link": "https://simt.kemdikbud.go.id/resume?id=EQha6ci5DcIJ3WJojmbDjg&name=rico-tandrio"
       },
       {
         "ID": 1,
@@ -566,7 +567,7 @@
         "year": "2021",
         "by": "Dinas Pendidikan Provinsi Jambi and MMKS",
         "type": "Honor & Awards",
-        "link": ""
+        "link": "https://drive.google.com/file/d/1mnYNw2-vfzn0wXeiCikGGlzbBzR1qoXi/view"
       }
     ],
     "featured": {
