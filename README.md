@@ -1,6 +1,6 @@
 # data-json-api
 
-This repository hosts a public JSON endpoint for article data consumed by `ricotandrio/personal-website`.
+This repository hosts public JSON files for personal projects.
 
 ## Endpoint URL
 
@@ -21,7 +21,7 @@ Each article object:
 - `date` (string, required, `YYYY-MM-DD`)
 - `summary` (string, optional)
 - `tags` (string[], optional)
-- `body` (string markdown, optional)
+- `body` (string, optional): markdown content or raw markdown URL
 
 ## Example payload (1 item)
 
@@ -34,7 +34,7 @@ Each article object:
       "date": "2024-09-01",
       "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",
       "tags": ["api", "looker-studio", "google-apps-script", "dashboard", "data-integration"],
-      "body": "# Connecting a Public API to Google Looker Dashboard with Google Script\n\n..."
+      "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/copilot/remove-repo-content-and-create-json-endpoint/personal-website/articles/connecting-public-api-looker-dashboard-google-script.md"
     }
   ]
 }
