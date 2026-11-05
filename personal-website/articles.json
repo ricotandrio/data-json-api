@@ -1,0 +1,28 @@
+{
+  "articles": [
+    {
+      "slug": "mobilenet-iris-recognition-lora-pruning-quantization",
+      "title": "MobileNet Iris Recognition with LoRA, Pruning, and Quantization",
+      "date": "2024-10-01",
+      "summary": "A practical exploration of optimizing iris recognition with MobileNet using LoRA adaptation, structured pruning, and quantization for efficient deployment.",
+      "tags": ["computer-vision", "mobilenet", "lora", "pruning", "quantization", "iris-recognition"],
+      "body": "# MobileNet Iris Recognition with LoRA, Pruning, and Quantization\n\nThis article explains how to build an iris recognition workflow with MobileNet and then optimize it with LoRA, pruning, and quantization for production constraints.\n\n## Why this approach\n\nMobile and edge environments need fast inference, small model size, and stable accuracy. Combining lightweight architecture and post-training/model-adaptation techniques can help balance those requirements.\n\n## Pipeline overview\n\n1. Prepare and clean iris image data.\n2. Train or fine-tune MobileNet for classification/identification.\n3. Apply LoRA to adapt key layers with lower parameter overhead.\n4. Prune redundant weights/channels to reduce complexity.\n5. Quantize the final model for smaller binaries and faster inference.\n\n## Evaluation focus\n\n- Accuracy and F1 before vs after optimization\n- Parameter count and model size\n- Latency on target hardware\n\n## Notes\n\nThe optimization strategy should be tuned to deployment targets and acceptable accuracy trade-offs."
+    },
+    {
+      "slug": "comparative-analysis-covid-19-classification-indonesia",
+      "title": "Comparative Analysis of COVID-19 Classification in Indonesia with Naïve Bayes, SVM, and K-Nearest Neighbors Algorithm",
+      "date": "2024-06-01",
+      "summary": "A comparative research study evaluating Naïve Bayes, SVM, and KNN for COVID-19 classification in Indonesia.",
+      "tags": ["machine-learning", "covid-19", "classification", "naive-bayes", "svm", "knn"],
+      "body": "# Comparative Analysis of COVID-19 Classification in Indonesia\n\nThis research compares Naïve Bayes, Support Vector Machine (SVM), and K-Nearest Neighbors (KNN) for COVID-19 classification in Indonesia.\n\n## Objective\n\nThe objective is to evaluate how each algorithm performs on the same dataset and identify the most effective method for the selected problem context.\n\n## Methods\n\n- Data preprocessing and feature preparation\n- Model training for Naïve Bayes, SVM, and KNN\n- Evaluation with consistent metrics across models\n\n## Comparison criteria\n\n- Accuracy\n- Precision\n- Recall\n- F1-score\n\n## Conclusion\n\nDifferent classifiers can behave differently depending on feature distribution and dataset characteristics. The final recommendation is based on empirical metric outcomes and model behavior during validation."
+    },
+    {
+      "slug": "connecting-public-api-looker-dashboard-google-script",
+      "title": "Connecting a Public API to Google Looker Dashboard with Google Script: A Step-by-Step Guide",
+      "date": "2024-09-01",
+      "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",
+      "tags": ["api", "looker-studio", "google-apps-script", "dashboard", "data-integration"],
+      "body": "# Connecting a Public API to Google Looker Dashboard with Google Script\n\nThis guide walks through connecting a public API to Google Looker Studio by using Google Apps Script to fetch, transform, and expose data in a report-friendly format.\n\n## What you will build\n\n- A Google Apps Script endpoint that requests API data\n- A normalized output structure for reporting\n- A Looker Studio data source connected to the script output\n\n## Main steps\n\n1. Select a public API and inspect its response schema.\n2. Create a Google Apps Script project and write fetch logic.\n3. Parse and reshape JSON fields for analytics use.\n4. Publish the script endpoint.\n5. Connect the endpoint to Looker Studio and map fields.\n\n## Best practices\n\n- Handle errors and empty responses gracefully\n- Cache responses when appropriate\n- Keep field names stable for dashboard compatibility"
+    }
+  ]
+}
