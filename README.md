@@ -6,7 +6,7 @@ This repository hosts public JSON files for personal projects.
 
 Use this URL for `VITE_ARTICLES_JSON_URL`:
 
-`https://raw.githubusercontent.com/ricotandrio/data-json-api/copilot/remove-repo-content-and-create-json-endpoint/personal-website/articles.json`
+`https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles.json`
 
 ## Response schema
 
@@ -34,7 +34,7 @@ Each article object:
       "date": "2024-09-01",
       "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",
       "tags": ["api", "looker-studio", "google-apps-script", "dashboard", "data-integration"],
-      "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/copilot/remove-repo-content-and-create-json-endpoint/personal-website/articles/connecting-public-api-looker-dashboard-google-script.md"
+      "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles/connecting-public-api-looker-dashboard-google-script.md"
     }
   ]
 }
