@@ -1,24 +1,12 @@
-# Comparative Analysis of COVID-19 Classification in Indonesia
+---
+title: "Comparative Analysis of COVID-19 Classification in Indonesia with Naïve Bayes, SVM, and K-Nearest Neighbors Algorithm"
+date: "2024-09-13"
+summary: "A comparative analysis of machine learning algorithms for COVID-19 classification in Indonesia."
+tags: ["research", "machine learning", "COVID-19"]
+---
 
-This research compares Naïve Bayes, Support Vector Machine (SVM), and K-Nearest Neighbors (KNN) for COVID-19 classification in Indonesia.
+# Comparative Analysis of COVID-19 Classification in Indonesia with Naïve Bayes, SVM, and K-Nearest Neighbors Algorithm
 
-## Objective
+This article was part of my research study course at university.
 
-The objective is to evaluate how each algorithm performs on the same dataset and identify the most effective method for the selected problem context.
-
-## Methods
-
-- Data preprocessing and feature preparation
-- Model training for Naïve Bayes, SVM, and KNN
-- Evaluation with consistent metrics across models
-
-## Comparison criteria
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-
-## Conclusion
-
-Different classifiers can behave differently depending on feature distribution and dataset characteristics. The final recommendation is based on empirical metric outcomes and model behavior during validation.
+Read more on [Notion Site](https://ricotandrio.notion.site/Comparative-Analysis-of-COVID-19-Classification-in-Indonesia-with-Na-ve-Bayes-SVM-and-K-Nearest-Ne-1005a747949b804f968cd32e3d3385ea).
