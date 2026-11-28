@@ -16,7 +16,7 @@ Top-level object:
 
 Each article object:
 
-- `slug` (string, required)
+- `id` (string, required)
 - `title` (string, required)
 - `date` (string, required, `YYYY-MM-DD`)
 - `summary` (string, optional)
@@ -29,7 +29,7 @@ Each article object:
 {
   "articles": [
     {
-      "slug": "connecting-public-api-looker-dashboard-google-script",
+      "id": "connecting-public-api-looker-dashboard-google-script",
       "title": "Connecting a Public API to Google Looker Dashboard with Google Script: A Step-by-Step Guide",
       "date": "2024-09-01",
       "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",

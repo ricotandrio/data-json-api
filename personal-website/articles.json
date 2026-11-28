@@ -1,7 +1,7 @@
 {
   "articles": [
     {
-      "slug": "mobilenet-iris-recognition-lora-pruning-quantization",
+      "id": "mobilenet-iris-recognition-lora-pruning-quantization",
       "title": "MobileNet Iris Recognition with LoRA, Pruning, and Quantization",
       "date": "2024-10-01",
       "summary": "A practical exploration of optimizing iris recognition with MobileNet using LoRA adaptation, structured pruning, and quantization for efficient deployment.",
@@ -16,7 +16,7 @@
       "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles/mobilenet-iris-recognition-lora-pruning-quantization.md"
     },
     {
-      "slug": "comparative-analysis-covid-19-classification-indonesia",
+      "id": "comparative-analysis-covid-19-classification-indonesia",
       "title": "Comparative Analysis of COVID-19 Classification in Indonesia with Naïve Bayes, SVM, and K-Nearest Neighbors Algorithm",
       "date": "2024-06-01",
       "summary": "A comparative research study evaluating Naïve Bayes, SVM, and KNN for COVID-19 classification in Indonesia.",
@@ -31,7 +31,7 @@
       "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles/comparative-analysis-covid-19-classification-indonesia.md"
     },
     {
-      "slug": "connecting-public-api-looker-dashboard-google-script",
+      "id": "connecting-public-api-looker-dashboard-google-script",
       "title": "Connecting a Public API to Google Looker Dashboard with Google Script: A Step-by-Step Guide",
       "date": "2024-09-01",
       "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",
