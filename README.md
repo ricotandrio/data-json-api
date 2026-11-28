@@ -1,44 +1,6 @@
 # data-json-api
 
-This repository hosts public JSON files for personal projects.
-
-## Endpoint URL
-
-Use this URL for `VITE_ARTICLES_JSON_URL`:
-
-`https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles.json`
-
-## Response schema
-
-Top-level object:
-
-- `articles`: array of article objects
-
-Each article object:
-
-- `id` (string, required)
-- `title` (string, required)
-- `date` (string, required, `YYYY-MM-DD`)
-- `summary` (string, optional)
-- `tags` (string[], optional)
-- `body` (string, optional): markdown content or raw markdown URL
-
-## Example payload (1 item)
-
-```json
-{
-  "articles": [
-    {
-      "id": "connecting-public-api-looker-dashboard-google-script",
-      "title": "Connecting a Public API to Google Looker Dashboard with Google Script: A Step-by-Step Guide",
-      "date": "2024-09-01",
-      "summary": "A practical guide to integrating a public API into Google Looker Studio using Google Apps Script as a data bridge.",
-      "tags": ["api", "looker-studio", "google-apps-script", "dashboard", "data-integration"],
-      "body": "https://raw.githubusercontent.com/ricotandrio/data-json-api/main/personal-website/articles/connecting-public-api-looker-dashboard-google-script.md"
-    }
-  ]
-}
-```
+This repository hosts public JSON files on GitHub Pages.
 
 ## robots
 
